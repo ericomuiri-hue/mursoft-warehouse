@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Oche, Let's Go!</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      background: #0d1b2e;
+      color: #fff;
+      padding: 32px 24px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header h1 { font-size: 1.8rem; color: #c0791f; margin-bottom: 4px; }
+    header p  { font-size: 0.95rem; color: #a0b8cc; }
+    .container { max-width: 740px; margin: 0 auto; }
+    h2 {
+      font-size: 1.15rem;
+      color: #0d1b2e;
+      margin: 32px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #c0791f;
+    }
+    p  { margin-bottom: 12px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { margin-bottom: 6px; }
+    a  { color: #c0791f; }
+    .last-updated {
+      font-size: 0.85rem;
+      color: #888;
+      text-align: center;
+      margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎯 Oche, Let's Go!</h1>
+    <p>Privacy Policy — Mursoft Warehouse</p>
+  </header>
+
+  <div class="container">
+
+    <p>This Privacy Policy explains how <strong>Oche, Let's Go!</strong> ("the app"), developed by <strong>Mursoft Warehouse</strong>, handles your information. We are committed to being transparent about what data is collected and why.</p>
+
+    <h2>1. Data We Collect</h2>
+    <p>The app itself does <strong>not collect or transmit any personal data</strong> to our servers. All player names, scores, and game history are stored locally on your device only and are never sent anywhere.</p>
+
+    <h2>2. Advertising (Google AdMob)</h2>
+    <p>The free version of the app displays banner advertisements provided by <strong>Google AdMob</strong>. AdMob may collect and use data to serve personalised ads, including:</p>
+    <ul>
+      <li>Device identifiers (Advertising ID)</li>
+      <li>IP address and approximate location</li>
+      <li>Device type, OS version, and language</li>
+      <li>App usage and interaction data</li>
+    </ul>
+    <p>This data is collected and processed by Google in accordance with their privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+    <p>You can opt out of personalised advertising at any time in your device settings under <strong>Google → Ads → Delete advertising ID</strong>.</p>
+    <p>Users who purchase the <strong>Remove Ads</strong> in-app purchase will have all advertising removed and AdMob will no longer be active.</p>
+
+    <h2>3. In-App Purchases (RevenueCat)</h2>
+    <p>In-app purchases are managed by <strong>RevenueCat</strong>. When you make a purchase, RevenueCat processes your transaction and may collect:</p>
+    <ul>
+      <li>Purchase history and entitlement status</li>
+      <li>An anonymous app user ID</li>
+      <li>Device and OS information</li>
+    </ul>
+    <p>RevenueCat's privacy policy is available at: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
+    <p>Payment processing is handled entirely by <strong>Google Play</strong>. We never see or store your payment details.</p>
+
+    <h2>4. Local Storage</h2>
+    <p>The app stores the following data locally on your device:</p>
+    <ul>
+      <li>Player names and colours you create</li>
+      <li>Game scores and win history</li>
+      <li>App settings (sound, premium status)</li>
+    </ul>
+    <p>This data never leaves your device and can be cleared at any time by uninstalling the app.</p>
+
+    <h2>5. Permissions</h2>
+    <p>The app requests the following Android permissions:</p>
+    <ul>
+      <li><strong>INTERNET</strong> — required to load advertisements</li>
+      <li><strong>ACCESS_NETWORK_STATE</strong> — required by AdMob to check connectivity before loading ads</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The app is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, please contact us and we will take steps to remove it.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+    <p><a href="mailto:ericomuiri@gmail.com">ericomuiri@gmail.com</a></p>
+
+    <p class="last-updated">Last updated: July 2026 &nbsp;·&nbsp; Mursoft Warehouse</p>
+
+  </div>
+</body>
+</html>
